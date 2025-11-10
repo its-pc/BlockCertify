@@ -1,0 +1,34 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Build outputs
+build/
+dist/
+coverage/
+
+# Truffle / compiled contracts (optional)
+# If you want to keep compiled JSONs, do NOT include the following.
+# Uncomment if you want to ignore compiled artifacts:
+# build/contracts/
+# .openzeppelin/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+.secret
+*.secret
+*.key
+*.pem
+keystore/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
